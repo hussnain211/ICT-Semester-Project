@@ -118,7 +118,7 @@ button:hover {
   <h1>We Value Your Feedback</h1>
   <p class="intro-text">Please share your thoughts to help us improve our services.</p>
 
-  <form>
+  <form id="feedbackForm">
     <label>Your Name:</label><br>
     <input type="text" required><br><br>
 
@@ -142,7 +142,7 @@ button:hover {
 </div>
 
 <script>
-document.getElementById("submitBtn").onclick = function() {
+document.getElementById("feedbackForm").onsubmit = function() {
   alert('Thank you for your feedback!');
 };
 </script>
