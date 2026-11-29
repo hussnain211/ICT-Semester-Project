@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CONTACT PAGE</title>
+
+<style>
+body {
+  margin: 0;
+  background-color: #e6f2ff;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #0b2545;
+  padding: 20px;
+  border-bottom: 3px solid #2563eb;
+  text-align: center;
+}
+
+nav img {
+  display: block;
+  margin: 0 auto 15px auto;
+  height: 100px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  margin: 0 18px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #93c5fd;
+}
+
+h1 {
+  color: #0b2545;
+  text-align: center;
+  margin-top: 35px;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #2563eb;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  background-color: white;
+  width: 65%;
+  margin: 0 auto 45px auto;
+  padding: 35px 45px;
+  border-radius: 12px;
+  border-top: 5px solid #0b2545;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h4 {
+  color: #0b2545;
+  border-left: 4px solid #2563eb;
+  padding-left: 12px;
+  margin-top: 20px;
+  margin-bottom: 6px;
+}
+
+.contact-box p {
+  color: #475569;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-top: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #cbd5e1;
+  margin: 28px 0;
+}
+
+h3 {
+  color: #0b2545;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+label {
+  color: #0b2545;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #0f294a;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.submit-box {
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  background-color: #0b2545;
+  color: white;
+  padding: 12px 28px;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+#map {
+  display: block;
+  max-width: 1000px;
+  margin: 20px auto;
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <img src="images/bg1.png" alt="Crave and Crumb Logo">
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About Us</a>
+  <a href="feedback.html">Feedback</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<h1>CONTACT US</h1>
+<p class="subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+<div class="contact-box">
+  <h4>ADRESS : </h4>
+  <p>Shop#18 <br> Main Brand Road,Gulgasht Colony, Multan</p>
+
+  <h4>PHONE</h4>
+  <p>+923285436691 <br> +923114647411 <br> +923316667612</p>
+
+  <h4>EMAIL</h4>
+  <p>cravencrumb@gmail.com</p>
+
+  <hr>
+
+  <h3>Fill this Form and send us a Message</h3>
+  <form id="contactForm">
+    <label>Your Name:</label><br>
+    <input type="text" placeholder="Enter your name" required><br><br>
+
+    <label>Your Email:</label><br>
+    <input type="email" placeholder="Enter your email" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea rows="4" placeholder="Write your message..." required></textarea><br><br>
+
+    <div class="submit-box">
+      <button type="submit">Send Message</button>
+    </div>
+  </form>
+
+  <iframe id = "map"
+  src="https://maps.google.com/maps?q=FAST%20NUCES%20Multan%20Campus%2C%20Plot%20E-01%2C%20Jinnah%20Ave%2C%20DHA%20Multan&t=&z=15&ie=UTF8&iwloc=&output=embed" >
+</iframe>
+</div>
+
+<script>
+document.getElementById("contactForm").onsubmit = function() {
+  alert('Thank you for contacting Crave & Crumb Bakery! We will reply soon.');
+};
+</script>
+
+</body>
+</html>

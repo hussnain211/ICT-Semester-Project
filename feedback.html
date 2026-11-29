@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FEEDBACK PAGE</title>
+
+<style>
+body {
+  margin: 0;
+  background-color: #e6f2ff;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #0b2545;
+  padding: 20px;
+  border-bottom: 3px solid #2563eb;
+  text-align: center;
+}
+
+nav img {
+  display: block;
+  margin: 0 auto 15px auto;
+  height: 100px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  margin: 0 18px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #93c5fd;
+}
+
+.feedback-box {
+  background-color: white;
+  width: 60%;
+  margin: 35px auto 45px auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  border-top: 5px solid #0b2545;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #0b2545;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.intro-text {
+  color: #475569;
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+label {
+  color: #0b2545;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #0f294a;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  background-color: #0b2545;
+  color: white;
+  padding: 12px 28px;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <img src="images/bg1.png" alt="Crave and Crumb Logo">
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About Us</a>
+  <a href="feedback.html">Feedback</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="feedback-box">
+
+  <h1>We Value Your Feedback</h1>
+  <p class="intro-text">Please share your thoughts to help us improve our services.</p>
+
+  <form>
+    <label>Your Name:</label><br>
+    <input type="text" required><br><br>
+
+    <label>Your Email:</label><br>
+    <input type="email" required><br><br>
+
+    <label>Rate Your Experience:</label><br>
+    <select>
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select><br><br>
+
+    <label>Your Feedback:</label><br>
+    <textarea rows="4" required></textarea><br><br>
+
+    <button id="submitBtn" type="submit">Submit</button>
+  </form>
+
+</div>
+
+<script>
+document.getElementById("submitBtn").onclick = function() {
+  alert('Thank you for your feedback!');
+};
+</script>
+
+</body>
+</html>

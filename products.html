@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PRODUCTS PAGE</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #e6f4ff;
+  color: #0b2545;
+  text-align: center;
+}
+
+nav {
+  background-color: #0b2545;
+  padding: 20px;
+  border-bottom: 3px solid #2563eb;
+}
+
+nav img {
+  display: block;
+  margin: 0 auto 15px auto;
+  height: 100px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  margin: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: royalblue;
+}
+
+h1 {
+  color: #0b2545;
+  margin-top: 40px;
+}
+
+.subtitle {
+  color: #1e40af;
+  font-size: 18px;
+}
+
+ul {
+  display: inline-block;
+  text-align: left;
+  margin: 10px auto 20px auto;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 20px auto;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #0b2545;
+  padding: 8px 12px;
+}
+
+th {
+  background: #0b2545;
+  color: white;
+}
+
+.products {
+  padding: 20px;
+}
+
+.card {
+  display: inline-block;
+  width: 260px;
+  background-color: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 3px solid #93c5fd;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: #0b2545;
+  margin: 12px 0 5px 0;
+}
+
+.card p {
+  color: #1e40af;
+  font-weight: bold;
+  margin: 5px 0 12px 0;
+}
+
+button {
+  background-color: #0b2545;
+  color: white;
+  padding: 10px 22px;
+  border: 2px solid royalblue;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: white;
+  color: royalblue;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <img src="images/bg1.png" alt="Crave and Crumb Logo">
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About Us</a>
+  <a href="feedback.html">Feedback</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<h1>Our Products</h1>
+<p class="subtitle">Freshly baked every morning, made with love!</p>
+
+<p><a href="https://en.wikipedia.org/wiki/Layer_cake" target="_blank" style="color: #5276c3;">Learn more about cake layers</a></p>
+
+<button>
+<a href="https://www.instagram.com/layers.bakeshop/?hl=en" target="_blank" style="color: #5276c3;">Instagram</a>
+</button>
+
+<br>
+
+<ul>
+  <li>Fresh sponge layers baked daily</li>
+  <li>Rich cream and chocolate fillings</li>
+  <li>Chilled sundae toppings</li>
+</ul>
+
+<table class="size-chart">
+  <tr>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Product</th>
+  </tr>
+  <tr>
+    <td>Red Velvet Cake</td>
+    <td>Rs. 2200</td>
+    <td>Almond Dry Cake</td>
+    <td>Rs. 1800</td>
+    <td>Chocolate Sponge Cake</td>
+  </tr>
+  <tr>
+    <td>Duo Chocolate Cake</td>
+    <td>Rs. 1500</td>
+    <td>Dry Chocolate Cake</td>
+    <td>Rs. 1500</td>
+    <td>Chocolate Truffle Cake</td>
+  </tr>
+  <tr>
+    <td>Lotus Three Layers Cake</td>
+    <td>Rs. 2300</td>
+    <td>Cream Cake</td>
+    <td>Rs. 1800</td>
+    <td>Creamy Sundae</td>
+  </tr>
+  <tr>
+    <td>Lotus Sundae</td>
+    <td>Rs. 600</td>
+    <td>Red Velvet Sundae</td>
+    <td>Rs. 600</td>
+    <td>Chocolate Sundae</td>
+  </tr>
+</table>
+
+<div class="products">
+
+  <div class="card">
+    <img src="images/cake11.jpeg" alt="Cake">
+    <h3>Red Velvet Cake</h3>
+    <p>Rs. 2200</p>
+    <button id="btn-red-velvet-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake5.jpeg" alt="Cake">
+    <h3>Almond Dry Cake</h3>
+    <p>Rs. 1800</p>
+    <button id="btn-almond-dry-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake3.jpeg" alt="Cake">
+    <h3>Chocolate Sponge Cake</h3>
+    <p>Rs. 2100</p>
+    <button id="btn-chocolate-sponge-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake6.jpeg " alt="Cake">
+    <h3>Duo Chocolate Cake</h3>
+    <p>Rs. 1500</p>
+    <button id="btn-duo-chocolate-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake4.jpeg" alt="Cake">
+    <h3>Dry Chocolate Cake</h3>
+    <p>Rs. 1500</p>
+    <button id="btn-dry-chocolate-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake2.jpeg" alt="Cake">
+    <h3>Chocolate Truffle Cake</h3>
+    <p>Rs. 2000</p>
+    <button id="btn-chocolate-truffle-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake7.jpeg" alt="Cake">
+    <h3>Lotus Three Layers Cake</h3>
+    <p>Rs. 2300</p>
+    <button id="btn-lotus-three-layers-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/cake9.jpeg" alt="Cake">
+    <h3>Cream Cake</h3>
+    <p>Rs. 1800</p>
+    <button id="btn-cream-cake">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/s2.jpeg" alt="Sundae">
+    <h3>Creamy Sundae</h3>
+    <p>Rs. 550</p>
+    <button id="btn-creamy-sundae">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/s3.jpeg" alt="Sundae">
+    <h3>Lotus Sundae</h3>
+    <p>Rs. 600</p>
+    <button id="btn-lotus-sundae">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/s4.jpeg" alt="Sundae">
+    <h3>Red Velvet Sundae</h3>
+    <p>Rs. 600</p>
+    <button id="btn-red-velvet-sundae">Order Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/s5.jpeg" alt="Sundae">
+    <h3>Chocolate Sundae</h3>
+    <p>Rs. 500</p>
+    <button id="btn-chocolate-sundae">Order Now</button>
+  </div>
+
+
+
+</div>
+
+<script>
+document.getElementById("btn-red-velvet-cake").onclick = function() {
+  alert('Red Velvet Cake added to your order!');
+};
+
+document.getElementById("btn-almond-dry-cake").onclick = function() {
+  alert('Almond Dry Cake added to your order!');
+};
+
+document.getElementById("btn-chocolate-sponge-cake").onclick = function() {
+  alert('Chocolate Sponge Cake added to your order!');
+};
+
+document.getElementById("btn-duo-chocolate-cake").onclick = function() {
+  alert('Duo Chocolate Cake added to your order!');
+};
+
+document.getElementById("btn-dry-chocolate-cake").onclick = function() {
+  alert('Dry Chocolate Cake added to your order!');
+};
+
+document.getElementById("btn-chocolate-truffle-cake").onclick = function() {
+  alert('Chocolate Truffle Cake added to your order!');
+};
+
+document.getElementById("btn-lotus-three-layers-cake").onclick = function() {
+  alert('Lotus Three Layers Cake added to your order!');
+};
+
+document.getElementById("btn-cream-cake").onclick = function() {
+  alert('Cream Cake added to your order!');
+};
+
+document.getElementById("btn-creamy-sundae").onclick = function() {
+  alert('Creamy Sundae added to your order!');
+};
+
+document.getElementById("btn-lotus-sundae").onclick = function() {
+  alert('Lotus Sundae added to your order!');
+};
+
+document.getElementById("btn-red-velvet-sundae").onclick = function() {
+  alert('Red Velvet Sundae added to your order!');
+};
+
+document.getElementById("btn-chocolate-sundae").onclick = function() {
+  alert('Sundae added to your order!');
+};
+</script>
+
+</body>
+</html>
